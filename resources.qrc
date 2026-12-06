@@ -1,0 +1,16 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+    <qresource prefix="/plainseat">
+        <file>icons/app.png</file>
+        <file>icons/app_24.png</file>
+        <file>icons/app_48.png</file>
+        <file>icons/app_96.png</file>
+        <file>icons/app_512.png</file>
+        <file>icons/home.svg</file>
+        <file>icons/roster.svg</file>
+        <file>icons/group.svg</file>
+        <file>icons/layout.svg</file>
+        <file>icons/swap.svg</file>
+        <file>icons/settings.svg</file>
+    </qresource>
+</RCC>
